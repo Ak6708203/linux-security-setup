@@ -13,3 +13,7 @@ Basic security steps on my Ubuntu laptop.
 ## 3. Check open ports
 - Command: `ss -tuln`
 - Result: most ports listen on localhost only. Port 5353 (mDNS) listens on all networks but is blocked by the firewall.
+
+## 4. Check who has admin power
+- Command: `getent group sudo`
+- Result: only one user (my own account) is in the sudo group.

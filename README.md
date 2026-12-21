@@ -17,3 +17,7 @@ Basic security steps on my Ubuntu laptop.
 ## 4. Check who has admin power
 - Command: `getent group sudo`
 - Result: only one user (my own account) is in the sudo group.
+
+## 5. Check if SSH is running
+- Command: `systemctl status ssh`
+- Result: SSH service is not installed, so there is no remote login door.

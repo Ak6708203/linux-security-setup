@@ -21,3 +21,16 @@ Basic security steps on my Ubuntu laptop.
 ## 5. Check if SSH is running
 - Command: `systemctl status ssh`
 - Result: SSH service is not installed, so there is no remote login door.
+
+## 6. Check automatic updates
+- Command: `systemctl status unattended-upgrades`
+- Result: the service is enabled and active, so security updates are handled automatically.
+
+## What I learned
+- How to update a Linux system and why it matters.
+- How to turn on and check a firewall (UFW).
+- How to read open ports with `ss -tuln`.
+- How to check admin users, SSH, and automatic updates.
+
+## Tools
+Ubuntu Linux, terminal, UFW, systemctl
